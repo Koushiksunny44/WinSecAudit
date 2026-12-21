@@ -1,9 +1,4 @@
-
-# ==========================================
-# WinSecAudit - Git Ignore Configuration
-# ==========================================
-
-# 1. Credentials and secrets
+# Credentials and secrets
 .env
 .env.*
 !.env.example
@@ -13,20 +8,25 @@
 *.key
 credentials.json
 secrets.json
+.streamlit/secrets.toml
 
-# 2. Security audit data
+# Real audit data, reports and logs (sample data in examples/ stays tracked)
 /reports/
 /logs/
 /exports/
 /evidence/
+/data/
+winsecaudit-*.json
+audit-*.json
 *.evtx
 *.etl
 *.dmp
 *.pcap
 *.pcapng
 *.log
+!examples/*.json
 
-# 3. Local databases
+# Local databases
 *.db
 *.sqlite
 *.sqlite3
@@ -34,19 +34,12 @@ secrets.json
 *.db-shm
 *.sqlite-wal
 *.sqlite-shm
-*.sqlite3-wal
-*.sqlite3-shm
 
-# 4. Local configuration
+# Local configuration
 config.local.json
 config.local.yaml
-.streamlit/secrets.toml
 
-# 5. PowerShell development
-*.ps1.bak
-*.ps1xml.bak
-
-# 6. Python environment and cache
+# Python
 .venv/
 venv/
 __pycache__/
@@ -55,24 +48,18 @@ __pycache__/
 .mypy_cache/
 .coverage
 htmlcov/
-
-# 7. Build and distribution
 build/
 dist/
 *.egg-info/
 
-# 8. IDE and editor files
+# IDE / OS
 .vscode/
 .idea/
 *.swp
 *.tmp
 *.bak
-
-# 9. Operating system files
 Thumbs.db
 Desktop.ini
 $RECYCLE.BIN/
 .DS_Store
-
-# 10. Jupyter Notebook checkpoints
 .ipynb_checkpoints/

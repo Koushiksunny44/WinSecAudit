@@ -1,0 +1,6 @@
+# Dashboard only. The core package (src/winsecaudit) uses the standard library.
+streamlit>=1.37
+plotly>=5.22
+
+# Development / tests
+pytest>=8.0
